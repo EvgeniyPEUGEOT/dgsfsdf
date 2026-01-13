@@ -1,0 +1,314 @@
+:root {
+    --primary: #0057b7;
+    --accent: #ffd700;
+    --dark: #002d5e;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(
+        180deg,
+        #0f172a,
+        #020617
+    );
+}
+
+main {
+    flex: 1;
+}
+
+.bg-home {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.85)
+        ),
+        url("images/pole_tsvety_zakat_116125_1920x1080.jpg")
+        center / cover no-repeat fixed;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1rem 6%;
+    background: linear-gradient(blue, lightblue);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 22px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: var(--accent);
+    color: var(--primary);
+}
+
+.hero-section {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.glass-box h1 {
+    font-size: 3.4rem;
+    margin-bottom: 1rem;
+}
+
+.glass-box p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 1.2rem;
+}
+
+.glass-box p:hover {
+    color: #000000;
+    transition: 0.3s;
+}
+
+.glass-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border-radius: 40px;
+    padding: 3rem;
+    max-width: 900px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    transition: 0.4s;
+}
+
+.glass-box:hover {
+    transform: translateY(-6px);
+}
+
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: 3.2rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.motto {
+    font-style: italic;
+    color: var(--accent);
+    font-size: 1.3rem;
+    margin-bottom: 1.8rem;
+}
+.btn-glow {
+    background: linear-gradient(135deg, #ffd700, #ffb700);
+    color: #1e293b;
+    padding: 16px 46px;
+    border-radius: 50px;
+    font-weight: 700;
+    box-shadow: 0 15px 40px rgba(255,215,0,0.5);
+    transition: 0.3s;
+}
+
+.btn-glow:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 25px 60px rgba(255,215,0,0.8);
+}
+
+
+
+.box {
+    padding: 60px 6%;
+}
+
+.flower-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+.flower-card {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 28px;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        background 0.4s ease,
+        opacity 0.8s ease;
+}
+
+.flower-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.flower-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 35px 80px rgba(0,0,0,0.7);
+}
+н
+
+.slider-box {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.slider-box img {
+    width: 100%;
+    border-radius: 30px;
+    transition: 0.5s;
+}
+
+.slider-controls {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-nav {
+    padding: 10px 28px;
+    border-radius: 30px;
+    border: none;
+    background: var(--accent);
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.flower-box {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.flower {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: auto;
+}
+
+
+.p {
+    position: absolute;
+    width: 60px;
+    height: 110px;
+    background: linear-gradient(180deg, #ffd700, #ffb700);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform-origin: center bottom;
+    transform: translate(-50%, -100%) rotate(var(--r));
+    box-shadow: 0 0 25px rgba(255,215,0,0.6);
+}
+
+.p:nth-child(1) { --r: 0deg; }
+.p:nth-child(2) { --r: 45deg; }
+.p:nth-child(3) { --r: 90deg; }
+.p:nth-child(4) { --r: 135deg; }
+.p:nth-child(5) { --r: 180deg; }
+.p:nth-child(6) { --r: 225deg; }
+.p:nth-child(7) { --r: 270deg; }
+.p:nth-child(8) { --r: 315deg; }
+
+
+.core {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    background: radial-gradient(circle, #1e293b, #020617);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: inset 0 0 12px rgba(255,255,255,0.2);
+}
+
+.flower-image {
+    width: 100%;
+    height: 180px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    transition: transform 0.4s ease;
+}
+
+.flower-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.flower-card:hover .flower-image img {
+    transform: scale(1.08);
+}
+
+
+.spin {
+    animation: spin 8s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0); }
+    to { transform: rotate(360deg); }
+}
+
+footer {
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.4rem; }
+    .glass-box { padding: 2rem; }
+}

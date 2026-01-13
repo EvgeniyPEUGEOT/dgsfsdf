@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Квіти Перемоги</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🌷 Квіти Перемоги</div>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="flowers.html">Символіка</a></li>
+            <li><a href="gallery.html" class="active">Галерея</a></li>
+            <li><a href="kaleidoscope.html">Калейдоскоп</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="box">
+    <h2>Квіти України у світлинах</h2>
+
+    <div class="slider-box">
+        <img id="main-slide" src="images/bg-main.jpg" alt="Квіти України">
+
+        <div class="slider-controls">
+            <button class="btn-nav" onclick="changeSlide(-1)">❮ Назад</button>
+            <button class="btn-nav" onclick="changeSlide(1)">Вперед ❯</button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>Квіти — символ надії та відродження</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

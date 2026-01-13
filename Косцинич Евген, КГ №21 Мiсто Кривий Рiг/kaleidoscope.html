@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калейдоскоп — Квіти Перемоги</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🌷 Квіти Перемоги</div>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="flowers.html">Символіка</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="kaleidoscope.html" class="active">Калейдоскоп</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="box">
+    <div class="glass-box">
+        <h2>Квітковий калейдоскоп</h2>
+        <p>Створи власний символ відродження України</p>
+
+        <div class="flower-box">
+            <div class="flower" id="flower">
+                <div class="p"></div><div class="p"></div>
+                <div class="p"></div><div class="p"></div>
+                <div class="p"></div><div class="p"></div>
+                <div class="p"></div><div class="p"></div>
+                <div class="core"></div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <label>Колір пелюсток</label><br><br>
+            <input type="color" id="flowerColor" value="#ffd700"><br><br>
+            <button class="btn-glow" onclick="flower.classList.toggle('spin')">
+                Запустити рух
+            </button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>“Квіти розквітають після дощу — як Україна після бурі.”</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
